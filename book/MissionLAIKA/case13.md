@@ -2,7 +2,7 @@
 ## Mission LAIKA: Forced to fly
 
 
-Air flowing around the wing of an airplane generates an aerodynamic force $\vec F$.
+Air flowing around the wing of an airplane generates an aerodynamic force $\textbf{F}$.
 
 <img src="../MissionLAIKA/img/case12-1.png">
 
