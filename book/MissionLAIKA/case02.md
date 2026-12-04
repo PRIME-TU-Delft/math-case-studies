@@ -11,19 +11,23 @@ _The following can be set as slides in a lecture presentation introducing the de
 
 
 
-The Cessna Citation II flies in the $xyz$-coordinate system. The aircraft starts turning from its current position $\vec x_0$, with velocity $\vec v_0$ and acceleration $\vec a$
+The Cessna Citation II flies in the $xyz$-coordinate system. The aircraft starts turning from its current position $\textbf{x}_0$ (assume $\textbf{x}_0=0$), with velocity $\textbf{v}_0$ and acceleration $\textbf{a}$.
 
 <img src="../MissionLAIKA/img/case2-1.png">
 
 
-We can approximate its position $\vec x(t)$ after $t$ seconds by 
-$\vec x(t) = \vec{x}_0 + \vec{v}_0 t + \vec a \dfrac{t^2}{2}$.
+We can approximate its position $\textbf{x}(t)$ after $t$ seconds by 
+$\textbf{x}(t) = \textbf{x}_0 + \textbf{v}_0 t + \textbf{a} \dfrac{t^2}{2}$.
 
 <img src="../MissionLAIKA/img/case2-2.png">
 
-This means that the trajectory of the airplane lies in the plane spanned by the vectors $\vec v_0$ and $\vec a$.
+This means that the trajectory of the airplane lies in the plane spanned by the vectors $\textbf{v}_0$ and $\textbf{a}$.
 
 <img src="../MissionLAIKA/img/case2-3.png">
+
+$\textbf{x}(t) \in \text{Span} \{\textbf{v}_0,\textbf{a}\}$
+
+The future trajectory of the aircraft is predetermined by the set of vectors $\textbf{v}_0$, $\textbf{a}$ and any point in which the aircraft can end is in the span of the characteristics of the flight.
 
 ### Grasple
 
