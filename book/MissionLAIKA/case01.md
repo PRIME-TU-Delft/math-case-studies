@@ -2,12 +2,12 @@
 {bdg-primary}`Animation` {bdg-success}`Slides`
 
 ## Mission LAIKA: Cleared for take-off?
-
+{bdg-primary}`Animation` 
 <iframe src="https://www.youtube.com/embed/ywKGTBe20Lc?si=_noQgKorHunbtztU" style="width: 100%; height: 500px;" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-## Slides
 
-### Mission LAIKA: Electricity in the cabin.
+## Mission LAIKA: Electricity in the cabin.
+{bdg-success}`Slides`
 
 ```{admonition} Tip
 :class: tip
@@ -36,7 +36,9 @@ Electrical Scheme of Cessna Citation
 
 The images show the dashboard of a Cessna Citation II and the electrical scheme of it.
 
-### Mission LAIKA: Kirchhoff's Laws
+## Mission LAIKA: Kirchhoff's Laws
+{bdg-success}`Slides`
+
 
 1. Kirchhoff's voltage law: The sum of all the voltages around a loop must equal 0.
 
