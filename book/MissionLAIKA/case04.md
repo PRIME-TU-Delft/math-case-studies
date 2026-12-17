@@ -4,7 +4,7 @@
 ## Mission LAIKA: Facing wind - I
 {bdg-primary}`Animation` 
 
-<iframe src="https://www.youtube.com/embed/JF9Xfm3LzTk?si=q0M4eXY0RlGZI3R0" style="width: 100%; height: 500px;" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe src="https://collegerama.tudelft.nl/mediasite/Play/242931b67c374b6482d053ad2f7dcd1d1d" style="width: 100%; height: 500px;" title="Collegerama video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ## Mission LAIKA: Pitch, roll, yaw
 {bdg-success}`Slides`

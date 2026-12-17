@@ -4,7 +4,7 @@
 
 ## Mission LAIKA: will the wings fall off? - revisited with beam
 
-<iframe src="https://www.youtube.com/embed/bS8eDBAfS4w?si=W35DoMNYRZID8Ew8" style="width: 100%; height: 500px;" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe src="https://collegerama.tudelft.nl/mediasite/Play/f0d34b60a90d483181833fef00ca5a3c1d" style="width: 100%; height: 500px;" title="Collegerama video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ## Exercise Python | Jupyter notebook
 
